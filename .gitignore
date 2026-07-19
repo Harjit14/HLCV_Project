@@ -1,0 +1,5 @@
+data/
+.lightning_studio/
+__pycache__/
+*.pyc
+.env
